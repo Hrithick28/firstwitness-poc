@@ -118,8 +118,11 @@ Running `python -m tests.run_all` and `python -m scripts.run_eval`:
 
 ---
 
-## 7. Demo and Pitch Links
+## 7. Live Deployment, Demo & Pitch Links
 
+- **Live Web App (Public HTTPS):** https://firstwitness-poc.onrender.com *(auto-seeded on boot; free-tier instance may take ~30–50s to wake if idle)*
+- **Interactive API Docs (OpenAPI / Swagger):** https://firstwitness-poc.onrender.com/docs
+- **GitHub Repository:** https://github.com/Hrithick28/firstwitness-poc
 - **Demo Video (Google Drive):** `[Insert Google Drive Link]`
 - **Pitch Deck (PDF/PPTX):** `[Insert Link]`
 
