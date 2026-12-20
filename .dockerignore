@@ -8,3 +8,4 @@ __pycache__/
 venv/
 app/uploads/*
 !app/uploads/.gitkeep
+docs/Demo.mp4
