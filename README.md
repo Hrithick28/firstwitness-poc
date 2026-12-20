@@ -123,8 +123,9 @@ Running `python -m tests.run_all` and `python -m scripts.run_eval`:
 - **Live Web App (Public HTTPS):** https://firstwitness-poc.onrender.com *(auto-seeded on boot; free-tier instance may take ~30–50s to wake if idle)*
 - **Interactive API Docs (OpenAPI / Swagger):** https://firstwitness-poc.onrender.com/docs
 - **GitHub Repository:** https://github.com/Hrithick28/firstwitness-poc
-- **Demo Video (Google Drive):** `[Insert Google Drive Link]`
-- **Pitch Deck (PDF/PPTX):** `[Insert Link]`
+- **Idea Submission (Google Drive):** https://drive.google.com/file/d/1o7CV4SVCeTbhhWohI56uloXpln10A5iV/view?usp=sharing
+- **Demo Video (Google Drive):** https://drive.google.com/file/d/13NXZzMFKqriAy5evIkUCeR9Yf5hisk77/view?usp=sharing
+- **Pitch Deck (Google Slides):** https://docs.google.com/presentation/d/12kT1yKx7RPr8jf0Ak4dj6Rsx3AsTX1Xj/edit?usp=sharing&ouid=104761041961185153524&rtpof=true&sd=true
 
 ---
 
