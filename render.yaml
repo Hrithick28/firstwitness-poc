@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: firstwitness-poc
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: FW_AUTO_SEED
+        value: "1"

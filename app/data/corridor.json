@@ -1,0 +1,127 @@
+{
+  "corridor_name": "NH-48 (Sriperumbudur–Krishnagiri) & Rural Feeder Spurs",
+  "assumptions": {
+    "highway_speed_kmph": 65,
+    "rural_spur_speed_kmph": 38,
+    "dispatch_mobilization_min": 6,
+    "scene_stabilization_min": 8,
+    "golden_hour_threshold_min": 60,
+    "data_notice": "Curated PoC road-graph and hospital capability sample. Free-flow speeds do not account for traffic congestion, weather, or live bed occupancy."
+  },
+  "nodes": [
+    {"id": "N01", "name": "Sriperumbudur", "lat": 12.9675, "lon": 79.9419, "km": 0, "road": "NH-48", "x": 860, "y": 140},
+    {"id": "N02", "name": "Sunguvarchatram", "lat": 12.9125, "lon": 79.8732, "km": 11, "road": "NH-48", "x": 795, "y": 162},
+    {"id": "N03", "name": "Kanchipuram Bypass", "lat": 12.8342, "lon": 79.7036, "km": 32, "road": "NH-48", "x": 700, "y": 188},
+    {"id": "N04", "name": "Kaveripakkam", "lat": 12.9056, "lon": 79.4614, "km": 60, "road": "NH-48", "x": 585, "y": 164},
+    {"id": "N05", "name": "Ranipet / Walajapet", "lat": 12.9275, "lon": 79.3331, "km": 76, "road": "NH-48", "x": 515, "y": 152},
+    {"id": "N06", "name": "Vellore Bypass", "lat": 12.9165, "lon": 79.1325, "km": 99, "road": "NH-48", "x": 420, "y": 155},
+    {"id": "N07", "name": "Pallikonda", "lat": 12.9142, "lon": 78.9472, "km": 121, "road": "NH-48", "x": 340, "y": 156},
+    {"id": "N08", "name": "Ambur", "lat": 12.7916, "lon": 78.7167, "km": 149, "road": "NH-48", "x": 262, "y": 202},
+    {"id": "N09", "name": "Vaniyambadi", "lat": 12.6819, "lon": 78.6203, "km": 166, "road": "NH-48", "x": 216, "y": 244},
+    {"id": "N10", "name": "Natrampalli", "lat": 12.5892, "lon": 78.5117, "km": 181, "road": "NH-48", "x": 168, "y": 280},
+    {"id": "N11", "name": "Bargur", "lat": 12.5439, "lon": 78.3608, "km": 200, "road": "NH-48", "x": 115, "y": 298},
+    {"id": "N12", "name": "Krishnagiri", "lat": 12.5186, "lon": 78.2137, "km": 218, "road": "NH-48", "x": 62, "y": 310},
+    {"id": "N13", "name": "Kannamangalam", "lat": 12.7478, "lon": 79.1489, "km": 119, "road": "SH-9 Spur", "x": 428, "y": 236},
+    {"id": "N14", "name": "Polur", "lat": 12.5119, "lon": 79.1231, "km": 147, "road": "SH-9 Spur", "x": 420, "y": 325},
+    {"id": "N15", "name": "Chengam Spur", "lat": 12.3094, "lon": 78.7950, "km": 189, "road": "SH-9 Spur", "x": 312, "y": 392},
+    {"id": "N16", "name": "Gudiyattam", "lat": 12.9446, "lon": 78.8732, "km": 142, "road": "SH-127 Spur", "x": 310, "y": 98},
+    {"id": "N17", "name": "Pernambut", "lat": 12.9367, "lon": 78.7164, "km": 160, "road": "SH-127 Spur", "x": 238, "y": 94},
+    {"id": "N18", "name": "V.Kota Ghat Border", "lat": 13.0350, "lon": 78.5010, "km": 187, "road": "SH-127 Spur", "x": 148, "y": 62}
+  ],
+  "edges": [
+    {"from": "N01", "to": "N02", "distance_km": 11.0, "speed_kmph": 68, "road_type": "highway"},
+    {"from": "N02", "to": "N03", "distance_km": 21.0, "speed_kmph": 68, "road_type": "highway"},
+    {"from": "N03", "to": "N04", "distance_km": 28.0, "speed_kmph": 68, "road_type": "highway"},
+    {"from": "N04", "to": "N05", "distance_km": 16.0, "speed_kmph": 66, "road_type": "highway"},
+    {"from": "N05", "to": "N06", "distance_km": 23.0, "speed_kmph": 66, "road_type": "highway"},
+    {"from": "N06", "to": "N07", "distance_km": 22.0, "speed_kmph": 65, "road_type": "highway"},
+    {"from": "N07", "to": "N08", "distance_km": 28.0, "speed_kmph": 64, "road_type": "highway"},
+    {"from": "N08", "to": "N09", "distance_km": 17.0, "speed_kmph": 62, "road_type": "highway"},
+    {"from": "N09", "to": "N10", "distance_km": 15.0, "speed_kmph": 62, "road_type": "highway"},
+    {"from": "N10", "to": "N11", "distance_km": 19.0, "speed_kmph": 64, "road_type": "highway"},
+    {"from": "N11", "to": "N12", "distance_km": 18.0, "speed_kmph": 64, "road_type": "highway"},
+    {"from": "N06", "to": "N13", "distance_km": 20.0, "speed_kmph": 42, "road_type": "rural_spur"},
+    {"from": "N13", "to": "N14", "distance_km": 28.0, "speed_kmph": 40, "road_type": "rural_spur"},
+    {"from": "N14", "to": "N15", "distance_km": 42.0, "speed_kmph": 38, "road_type": "rural_spur"},
+    {"from": "N07", "to": "N16", "distance_km": 21.0, "speed_kmph": 40, "road_type": "rural_spur"},
+    {"from": "N16", "to": "N17", "distance_km": 18.0, "speed_kmph": 38, "road_type": "rural_spur"},
+    {"from": "N17", "to": "N18", "distance_km": 27.0, "speed_kmph": 34, "road_type": "rural_spur"}
+  ],
+  "hospitals": [
+    {
+      "id": "HOSP-01",
+      "name": "Sriperumbudur Trauma & Critical Care",
+      "node_id": "N01",
+      "trauma_level": "Level II",
+      "capabilities": ["neuro", "ortho", "icu", "blood_bank"],
+      "icu_beds_available_simulated": 4,
+      "verified_date": "2026-11-15",
+      "is_simulated_availability": true
+    },
+    {
+      "id": "HOSP-02",
+      "name": "Kanchipuram District Medical Hospital",
+      "node_id": "N03",
+      "trauma_level": "Level II",
+      "capabilities": ["ortho", "icu", "blood_bank"],
+      "icu_beds_available_simulated": 3,
+      "verified_date": "2026-11-15",
+      "is_simulated_availability": true
+    },
+    {
+      "id": "HOSP-03",
+      "name": "Ranipet Sub-District Hospital",
+      "node_id": "N05",
+      "trauma_level": "Level III",
+      "capabilities": ["basic_stabilization", "ortho"],
+      "icu_beds_available_simulated": 1,
+      "verified_date": "2026-11-15",
+      "is_simulated_availability": true
+    },
+    {
+      "id": "HOSP-04",
+      "name": "Vellore Tertiary Trauma Centre",
+      "node_id": "N06",
+      "trauma_level": "Level I",
+      "capabilities": ["neuro", "ortho", "burn", "icu", "blood_bank"],
+      "icu_beds_available_simulated": 8,
+      "verified_date": "2026-11-15",
+      "is_simulated_availability": true
+    },
+    {
+      "id": "HOSP-05",
+      "name": "Ambur Emergency Stabilization Unit",
+      "node_id": "N08",
+      "trauma_level": "Level III",
+      "capabilities": ["basic_stabilization"],
+      "icu_beds_available_simulated": 0,
+      "verified_date": "2026-11-15",
+      "is_simulated_availability": true
+    },
+    {
+      "id": "HOSP-06",
+      "name": "Krishnagiri Medical College Trauma Wing",
+      "node_id": "N12",
+      "trauma_level": "Level I",
+      "capabilities": ["neuro", "ortho", "burn", "icu", "blood_bank"],
+      "icu_beds_available_simulated": 6,
+      "verified_date": "2026-11-15",
+      "is_simulated_availability": true
+    },
+    {
+      "id": "HOSP-07",
+      "name": "Polur Community Health Clinic",
+      "node_id": "N14",
+      "trauma_level": "Level III",
+      "capabilities": ["basic_stabilization"],
+      "icu_beds_available_simulated": 0,
+      "verified_date": "2026-11-15",
+      "is_simulated_availability": true
+    }
+  ],
+  "baseline_ambulances": [
+    {"id": "AMB-101", "callsign": "NH48-ALS-01 (Simulated)", "node_id": "N02", "type": "ALS"},
+    {"id": "AMB-102", "callsign": "NH48-ALS-02 (Simulated)", "node_id": "N06", "type": "ALS"},
+    {"id": "AMB-103", "callsign": "NH48-ALS-03 (Simulated)", "node_id": "N12", "type": "ALS"}
+  ]
+}
